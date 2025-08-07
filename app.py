@@ -53,15 +53,15 @@ if 'model_trained' not in st.session_state:
 
 
 
-@st.cache_data
-def load_data_from_url(url):
-    response = requests.get(url)
-    df = pd.read_csv(io.StringIO(response.text))
-    return df
-
-CSV_URL = "https://drive.google.com/uc?export=download&id=1-AmrZLwBvrtMa0KbnwHCyyoX88sK-bBa"
-
-df = load_data_from_url(CSV_URL)
+# @st.cache_data
+# def load_data_from_url(url):
+#     response = requests.get(url)
+#     df = pd.read_csv(io.StringIO(response.text))
+#     return df
+#
+# CSV_URL = "https://drive.google.com/uc?export=download&id=1-AmrZLwBvrtMa0KbnwHCyyoX88sK-bBa"
+#
+# df = load_data_from_url(CSV_URL)
 
 
 
@@ -387,7 +387,7 @@ st.caption("© 2025 Fraud Detection System | v2.7")
 
 #how to access this code or run the code...
 #  cd /Users/asadullahibnferdous/Documents/AI\ and\ ML/
-#  streamlit run fraud_detection.py
+#  streamlit run app.py
 
 
 
